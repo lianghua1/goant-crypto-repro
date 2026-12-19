@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goant-crypto-repro"
+version = "0.1.0"
+description = "Crypto-market reproduction of GoAnt quality-diversity alpha search"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "pyarrow>=14", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+goant-crypto = "goant_crypto.cli:main"
+
+[tool.setuptools]
+packages = ["goant_crypto"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

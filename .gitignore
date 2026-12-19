@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# User-supplied market data and all local experiment output
+/data/
+/results/
+/results-*/
+/results*/
+
+# Local paper copies / extracted full text; cite the public paper instead
+/docs/sources/

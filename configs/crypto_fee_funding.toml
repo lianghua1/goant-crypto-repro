@@ -1,0 +1,38 @@
+[data]
+root = "data"
+bars_dir = "futures_all/adapted"
+bookdepth_dir = "bookdepth_5m"
+timeframe = "15m"
+symbols = ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE", "ADA", "LINK", "AVAX", "LTC", "BCH", "TRX", "DOT"]
+include_l2 = true
+include_perp_features = false
+minimum_cross_section = 8
+development_fraction = 0.80
+bar_minutes = 15
+rebalance_minutes = 60
+forward_horizon_hours = 1
+
+[search]
+budget = 500
+seeds = [101]
+max_depth = 5
+niche_radius = 0.65
+connector_k = 4
+calibration_genomes = 500
+calibration_seed = 731
+null_genomes = 500
+q_null_quantile = 0.95
+redundancy_threshold = 0.70
+
+[execution]
+# Baseline all-taker commission scenario; no spread or market-impact proxy.
+portfolio_notional_usd = 10000.0
+taker_fee_bps_per_side = 5.0
+base_half_spread_bps = 0.0
+impact_scale_bps = 0.0
+minimum_quote_volume_usd = 1000.0
+funding_method = "settlement_event"
+funding_interval_hours = 8
+
+[output]
+directory = "results-fee-funding"

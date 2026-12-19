@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this repository."
+title: "GoAnt Crypto Reproduction"
+type: software
+abstract: "Independent crypto-market adaptation of GoAnt quality-diversity alpha search mechanisms."
+version: 0.1.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/lianghua1/goant-crypto-repro"
+references:
+  - type: article
+    title: "GoAnt: Quality-Diversity Multi-Agent Search for Alpha Factor Discovery in Market Microstructure Data"
+    url: "https://arxiv.org/abs/2609.08719v1"
+    year: 2026
